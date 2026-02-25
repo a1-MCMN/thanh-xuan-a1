@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Kỉ Niệm Lớp 12</title>
+
+<style>
+body{
+    margin:0;
+    padding:60px 40px;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(120deg,#eaf3ff,#f6d9ff);
+}
+
+h1{
+    text-align:center;
+    color:#7a3db8;
+    margin-bottom:60px;
+    font-size:36px;
+}
+
+/* LƯỚI TỔNG */
+.memories{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:40px;
+    justify-items:center;
+}
+
+/* THẺ CHUNG */
+.card{
+    width:260px;
+    height:160px;
+    background:#f2f4f8;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+/* NGHIÊNG NHẸ */
+.card:nth-child(odd){ transform:rotate(-3deg); }
+.card:nth-child(even){ transform:rotate(3deg); }
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* ẢNH */
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* VIDEO */
+.card video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    cursor:pointer;
+}
+
+/* VIDEO LÀM NỔI BẬT */
+.video{
+    grid-column: span 2;
+    width:560px;
+    height:320px;
+    transform:none !important;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📸 Kỉ Niệm Lớp 12</h1>
+
+<div class="memories">
+
+    <!-- ẢNH -->
+    <div class="card"><img src="https://files.catbox.moe/17lv0o.jpg"></div>
+    <div class="card"><img src="https://files.catbox.moe/aw50ip.jpg"></div>
+    <div class="card"><img src="https://files.catbox.moe/c6gnw6.jpg"></div>
+    <div class="card"><img src="https://files.catbox.moe/6hrxym.jpg"></div>
+
+    <!-- VIDEO TRUNG TÂM -->
+    <div class="card video">
+        <video controls>
+            <source src="7466674368186.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- ẢNH -->
+    <div class="card"><img src="https://files.catbox.moe/9uohwh.jpg"></div>
+    <div class="card"><img src="https://files.catbox.moe/pksfkk.jpg"></div>
+
+    <!-- VIDEO TRUNG TÂM -->
+    <div class="card video">
+        <video controls>
+            <source src="7466670125456.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- ẢNH -->
+    <div class="card"><img src="https://files.catbox.moe/u84nhn.jpg"></div>
+    <div class="card"><img src="https://files.catbox.moe/57wvaf.jpg"></div>
+    <div class="card"><img src="https://files.catbox.moe/afbjx7.jpg"></div>
+    <div class="card"><img src="https://files.catbox.moe/qipzvl.jpg"></div>
+
+</div>
+
+</body>
+</html>
